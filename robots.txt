@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Gereksiz taranmasina gerek olmayan dosyalar (Eger varsa)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+
+# CSS ve JS dosyalarinin taranmasina izin ver (Google siteni gozuyle gormeli)
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+
+# Site Haritasi Yolu
+Sitemap: https://bydhair.kz/sitemap.xml
