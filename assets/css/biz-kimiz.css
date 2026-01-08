@@ -475,7 +475,7 @@
     border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-block;
 }
 
-/* 9. FOOTER (DÜZELTİLDİ VE SABİTLENDİ) */
+/* 9. FOOTER */
 .byd-footer {
     background-color: #b7ecea !important;
     padding: 80px 0 25px 0;
@@ -491,14 +491,14 @@
 .byd-footer-grid {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start; /* Kaymayı önlemek için üstten hizalama */
+    align-items: flex-start; 
     gap: 40px;
     flex-wrap: wrap;
 }
 
 .byd-footer-col {
     flex: 1;
-    min-width: 250px; /* Çok geniş olmaması için min-width düşürüldü */
+    min-width: 250px; 
 }
 
 /* Logo ve Hakkında */
